@@ -1,0 +1,31 @@
+$ dpkg -i dist/helloworld_Taha_Ramadan.deb
+(Reading database ... 42828 files and directories currently installed.)
+Preparing to unpack .../helloworld_Taha_Ramadan.deb ...
+Unpacking helloworld (1.0) over (1.0) ...
+Setting up helloworld (1.0) ...
+
+$ dpkg -l helloworld
+Desired=Unknown/Install/Remove/Purge/Hold
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
+||/ Name           Version      Architecture Description
++++-==============-============-============-==================================
+ii  helloworld     1.0          amd64        Console greeting from Taha Ramadan
+
+$ dpkg -L helloworld
+/.
+/usr
+/usr/local
+/usr/local/bin
+/usr/local/bin/helloworld
+/usr/share
+/usr/share/doc
+/usr/share/doc/helloworld
+/usr/share/doc/helloworld/README.md
+/usr/share/doc/helloworld/user_guide.txt
+
+$ command -v helloworld
+/usr/local/bin/helloworld
+
+$ /usr/local/bin/helloworld
+Hello, World from Taha_Ramadan!

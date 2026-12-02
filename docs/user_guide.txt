@@ -1,0 +1,17 @@
+Hello World
+===========
+
+This console program displays: Hello, World from Taha_Ramadan!
+
+Windows
+Install the MSI and run this command in PowerShell:
+  & "$env:LOCALAPPDATA\Programs\Hello World - Taha Ramadan\helloworld.exe"
+Remove the application through Settings > Apps > Installed apps.
+
+Debian and Ubuntu
+Install the DEB with apt from the directory containing the package:
+  sudo apt install ./helloworld_Taha_Ramadan.deb
+Run the installed application:
+  helloworld
+Remove the application:
+  sudo apt remove helloworld

@@ -1,0 +1,16 @@
+> wix msi decompile -o build/windows/inspection.wxs dist/helloworld_Taha_Ramadan.msi
+
+Package attributes from the compiled MSI
+Codepage = 65001
+UpgradeCode = {ED6162FA-AF70-4CE8-A700-7B71A9F5023D}
+Manufacturer = Taha Ramadan
+ProductCode = {4269B6D4-63BD-46B1-BF7E-26C7B4EB184A}
+Language = 0
+Name = Hello World - Taha Ramadan
+Version = 1.0.0
+Scope = perUser
+
+Packaged file names from the compiled MSI
+README.md
+user_guide.txt
+helloworld.exe

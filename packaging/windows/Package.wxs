@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="Hello World - Taha Ramadan" Manufacturer="Taha Ramadan"
+           Version="1.0.0" UpgradeCode="ED6162FA-AF70-4CE8-A700-7B71A9F5023D"
+           Scope="perUser" InstallerVersion="500">
+    <MajorUpgrade DowngradeErrorMessage="A newer version of Hello World is installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="UserProgramsFolder" Name="Programs">
+        <Directory Id="INSTALLFOLDER" Name="Hello World - Taha Ramadan">
+          <Component Id="Program" Guid="3455D294-E833-47DA-8139-983BF2C7AA7F">
+            <File Source="$(var.Binary)" />
+            <RegistryValue Root="HKCU" Key="Software\TahaRamadan\Lab11HelloWorld"
+                           Name="Program" Type="integer" Value="1" KeyPath="yes" />
+            <RemoveFolder Id="RemoveInstallFolder" On="uninstall" />
+          </Component>
+          <Directory Id="DOCFOLDER" Name="docs">
+            <Component Id="Readme" Guid="C0A6E581-6449-41D0-A14F-7855F22B717D">
+              <File Source="$(var.Readme)" />
+              <RegistryValue Root="HKCU" Key="Software\TahaRamadan\Lab11HelloWorld"
+                             Name="Readme" Type="integer" Value="1" KeyPath="yes" />
+              <RemoveFolder Id="RemoveDocFolder" On="uninstall" />
+            </Component>
+            <Component Id="UserGuide" Guid="2AA66A82-B28A-47C5-9E4D-9CBD5C92825A">
+              <File Source="$(var.UserGuide)" />
+              <RegistryValue Root="HKCU" Key="Software\TahaRamadan\Lab11HelloWorld"
+                             Name="UserGuide" Type="integer" Value="1" KeyPath="yes" />
+            </Component>
+          </Directory>
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+
+    <Feature Id="MainFeature" Title="Hello World application and documentation" Level="1">
+      <ComponentRef Id="Program" />
+      <ComponentRef Id="Readme" />
+      <ComponentRef Id="UserGuide" />
+    </Feature>
+  </Package>
+</Wix>

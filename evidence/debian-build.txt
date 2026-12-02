@@ -1,0 +1,33 @@
+$ bash packaging/debian/build.sh
++ gcc -std=c17 -Wall -Wextra -O2 src/linux/helloworld.c -o /tmp/tmp.XpQnPk4xJX/usr/local/bin/helloworld
++ install -m 0644 packaging/debian/control /tmp/tmp.XpQnPk4xJX/DEBIAN/control
++ install -m 0644 README.md docs/user_guide.txt /tmp/tmp.XpQnPk4xJX/usr/share/doc/helloworld/
++ dpkg-deb --root-owner-group --build /tmp/tmp.XpQnPk4xJX dist/helloworld_Taha_Ramadan.deb
+dpkg-deb: building package 'helloworld' in 'dist/helloworld_Taha_Ramadan.deb'.
++ rm -r -- /tmp/tmp.XpQnPk4xJX
+
+$ dpkg-deb -I dist/helloworld_Taha_Ramadan.deb
+ new Debian package, version 2.0.
+ size 3892 bytes: control archive=331 bytes.
+     301 bytes,     9 lines      control
+ Package: helloworld
+ Version: 1.0
+ Section: utils
+ Priority: optional
+ Architecture: amd64
+ Maintainer: Taha Ramadan <183819987+TR05-LB@users.noreply.github.com>
+ Depends: libc6 (>= 2.34)
+ Description: Console greeting from Taha Ramadan
+  Prints a personalized Hello World greeting and includes a user guide.
+
+$ dpkg-deb -c dist/helloworld_Taha_Ramadan.deb
+drwxr-xr-x root/root         0 2026-12-02 18:06 ./
+drwxr-xr-x root/root         0 2026-12-02 18:06 ./usr/
+drwxr-xr-x root/root         0 2026-12-02 18:06 ./usr/local/
+drwxr-xr-x root/root         0 2026-12-02 18:06 ./usr/local/bin/
+-rwxr-xr-x root/root     15968 2026-12-02 18:06 ./usr/local/bin/helloworld
+drwxr-xr-x root/root         0 2026-12-02 18:06 ./usr/share/
+drwxr-xr-x root/root         0 2026-12-02 18:06 ./usr/share/doc/
+drwxr-xr-x root/root         0 2026-12-02 18:06 ./usr/share/doc/helloworld/
+-rw-r--r-- root/root      1912 2026-12-02 18:06 ./usr/share/doc/helloworld/README.md
+-rw-r--r-- root/root       522 2026-12-02 18:06 ./usr/share/doc/helloworld/user_guide.txt

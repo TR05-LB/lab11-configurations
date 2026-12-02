@@ -1,0 +1,24 @@
+> msiexec.exe /i dist/helloworld_Taha_Ramadan.msi /qb /norestart
+Windows Installer exit code: 0
+Windows Installer installed the product. Product Name: Hello World - Taha Ramadan. Product Version: 1.0.0. Product Language: 0. Manufacturer: Taha Ramadan. Installation success or error status: 0.
+
+> Windows Installed Apps registration
+
+DisplayName      : Hello World - Taha Ramadan
+DisplayVersion   : 1.0.0
+Publisher        : Taha Ramadan
+WindowsInstaller : 1
+ProductCode      : {4269B6D4-63BD-46B1-BF7E-26C7B4EB184A}
+
+
+> Verify installed files
+
+Name           Length
+----           ------
+helloworld.exe 134407
+README.md        1912
+user_guide.txt    522
+
+
+> Run the installed helloworld.exe
+Hello, World from Taha_Ramadan!
