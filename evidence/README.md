@@ -1,6 +1,6 @@
 # Build and installation verification
 
-[Verification video](verification.mp4) plays back command output captured during the lab. The transcripts provide the full output for inspection.
+[Verification video](verification.mp4) records the Windows Command Prompt window while the MSI and DEB are rebuilt. It shows the submitted packages being reinstalled, checked, and run on Windows and Ubuntu 24.04 via WSL. The transcripts below document the original builds and installations.
 
 | Evidence | Captured output |
 | --- | --- |
